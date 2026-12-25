@@ -12,7 +12,7 @@
 
 <img align="right" height="200px" alt="GIF" src="https://github.com/digvijaysingh10/digvijaysingh10/blob/main/coder.gif" />
 
-Senior Full-Stack Developer based in Gurgaon, India, targeting Forward Deployed Engineer roles. I build fast web and mobile apps with React, Next.js, Node.js, and TypeScript, with a focus on customer-facing engineering, AI product deployment, LLM integration, rapid prototyping, and stakeholder discovery.
+Senior Full-Stack Developer based in Gurgaon, India, with experience in customer-facing engineering, AI deployment, and LLM integration. I build fast web and mobile apps with React, Next.js, Node.js, and TypeScript, with a focus on rapid prototyping and stakeholder discovery.
 
 Currently at **WebReinvent**. Previously **Founding Engineer at KollegeApply**.
 
