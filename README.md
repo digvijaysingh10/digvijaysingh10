@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=111827&height=120&section=header&text=Digvijay%20Singh&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Senior%20Full-Stack%20Developer&descAlignY=62&descSize=16" alt="Digvijay Singh, Senior Full-Stack Developer" width="100%" />
+<img src="https://github.com/digvijaysingh10/digvijaysingh10/blob/main/banner.png" align="center" style="width: 100%" />
 
 <p>
   <a href="https://digvijay-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-digvijay--dev.vercel.app-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
@@ -10,7 +10,9 @@
 
 </div>
 
-Senior Full-Stack Developer based in Gurgaon, India. I build fast web and mobile apps with React, Next.js and Node.js, with 4+ years shipping products people use every day.
+<img align="right" height="200px" alt="GIF" src="https://github.com/digvijaysingh10/digvijaysingh10/blob/main/coder.gif" />
+
+Senior Full-Stack Developer based in Gurgaon, India, targeting Forward Deployed Engineer roles. I build fast web and mobile apps with React, Next.js, Node.js, and TypeScript, with a focus on customer-facing engineering, AI product deployment, LLM integration, rapid prototyping, and stakeholder discovery.
 
 Currently at **WebReinvent**. Previously **Founding Engineer at KollegeApply**.
 
@@ -38,8 +40,12 @@ Currently at **WebReinvent**. Previously **Founding Engineer at KollegeApply**.
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=digvijaysingh10&layout=compact&hide_border=true" alt="Most used languages" />
 </div>
 
+<p align="center"><img src="https://streak-stats.demolab.com?user=digvijaysingh10&hide_border=true" alt="GitHub streak stats" /></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/digvijaysingh10/digvijaysingh10/output/github-contribution-grid-snake.svg" alt="Contribution snake" /></p>
+
 ### Currently
 
-Building at WebReinvent, running local LLMs with Ollama, and building AI-assisted tools.
+Building JobPilot AI, an AI job matching agent. Also building at WebReinvent, running local LLMs with Ollama, and building AI-assisted tools.
 
 Best way to reach me is through my [portfolio contact form](https://digvijay-dev.vercel.app/#contact).
