@@ -3,7 +3,7 @@
 <img src="https://github.com/digvijaysingh10/digvijaysingh10/blob/main/banner.png" align="center" style="width: 100%" />
 
 <p>
-  <a href="https://digvijay-dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-digvijay--dev.vercel.app-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://digvijay.is-a.dev"><img src="https://img.shields.io/badge/Portfolio-digvijay.is--a.dev-111827?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/digvijaysinghvg/"><img src="https://img.shields.io/badge/LinkedIn-digvijaysinghvg-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/digvijaysingh10"><img src="https://img.shields.io/badge/GitHub-digvijaysingh10-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
@@ -48,4 +48,4 @@ Currently at **WebReinvent**. Previously **Founding Engineer at KollegeApply**.
 
 Building JobPilot AI, an AI job matching agent. Also building at WebReinvent, running local LLMs with Ollama, and building AI-assisted tools.
 
-Best way to reach me is through my [portfolio contact form](https://digvijay-dev.vercel.app/#contact).
+Best way to reach me is through my [portfolio contact form](https://digvijay.is-a.dev/#contact).
